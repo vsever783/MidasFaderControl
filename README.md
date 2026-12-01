@@ -18,7 +18,7 @@ published yet.
 
 ## Download
 
-Get the latest APK from **[Releases](../../releases/latest)**.
+Get the latest APK from **[1.5-beta.1 pre-release](../../releases/tag/v1.5-beta.1)**.
 
 Requirements:
 
@@ -86,8 +86,7 @@ indicator, channel number, name and colour from the console.
 
 - Aux buses, matrices and masters: compressor with mode (corrective …
   shimmer) and MORE, 6-band EQ with graph, matrix sends, link. Aux buses
-  and masters: phase; aux buses also delay, all sends PRE / POST and bus
-  mode (MIX / MIX MINUS / GROUP).
+  and masters: phase; aux buses also delay and all sends PRE / POST.
 - Aux returns: EQ, sends to aux buses and matrices, pan and more - the same
   screen as a channel.
 - Sends on fader: channel faders control the send to a chosen bus or matrix.
@@ -102,21 +101,30 @@ screen without scrolling; graphs, knobs and buttons grow to use the space.
 
 ---
 
-## Not yet verified on a real console
+## Current beta and compatibility
 
-These features are implemented, but have not yet been confirmed on a live
-Pro2. Use with care and report what you see:
+Version **1.5-beta.1** adds console identification and diagnostic report export.
+Open **DIAGNOSTICS** on the connection or role screen, tap the connection
+status during use, or tap the Reconnecting overlay. Choose **SAVE REPORT**
+to save a text file.
 
-- **Insert return** selection.
-- **Aux return screen**, compressor **MORE**, aux bus **delay** (raw value),
-  **phase**, **all sends PRE / POST** (new in 1.3), **aux bus mode** (new in
-  1.4) — simulator only.
-- **Reconnecting after a console restart** (works with the simulator).
-- Compressor **RATIO** values between the scale marks; **knee / width**
-  position names; **mono level** scale.
+The active control layout remains **PRO2** with 56 primary inputs, 8 returns,
+16 aux buses and 8 matrices. PRO1, PRO6 and PRO X identification is included,
+while their complete control layouts and OSC compatibility still require
+adaptation and hardware testing. See [COMPATIBILITY.md](COMPATIBILITY.md).
 
-Not possible over the network (checked on a live console): scenes, TAP tempo,
-linking channels from the app (LINK shows the state only).
+Recent live PRO2 checks covered SOF targeting, input EQ and dynamics,
+PRE/POST and send enable, insert-return source selection, name editing and
+Wi-Fi reconnection. These checks used PRO2 G3.4.6 Build 9. The 1.5-beta.1
+network and diagnostic changes passed 61 unit tests and emulator/simulator
+checks, with new hardware validation still pending.
+
+Scene recall, TAP writes and MIX / MIX MINUS / GROUP switching remain
+unconfirmed. Meter calibration, some parameter scales and operation on
+other models require further verification.
+
+The beta APK has debugging disabled and uses the local test signing key.
+A permanent production signing key has not yet been configured.
 
 ---
 
@@ -135,7 +143,7 @@ Wi-Fi с телефона или планшета. Режим инженера �
 Режим музыканта — свой мониторный микс. Есть демо-режим без пульта и две
 темы оформления, STANDARD и PRO2.
 
-Скачайте APK в разделе **[Releases](../../releases/latest)**. Нужен Android 7.0
+Скачайте APK в разделе **[1.5-beta.1 pre-release](../../releases/tag/v1.5-beta.1)**. Нужен Android 7.0
 или новее, устройство должно быть в одной сети с пультом.
 
 Протокол пульта закрытый и восстановлен реверс-инжинирингом. Перед
